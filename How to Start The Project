@@ -1,0 +1,14 @@
+python3 -m venv .venv
+source .venv/bin/activate
+
+
+make setup
+
+
+pip install -r requirements.txt
+pip install -e .
+
+# In a new terminal, from repo root:
+cd project
+npm install
+npm run dev
